@@ -1,0 +1,19 @@
+[0.578s] Invoking command in '/home/jadahk/unita_first_step/build/practice_pkg': PYTHONPATH=/home/jadahk/unita_first_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jadahk/unita_first_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jadahk/unita_first_step/build/practice_pkg/build --no-deps symlink_data
+[0.801s] running develop
+[0.973s] running egg_info
+[0.973s] writing practice_pkg.egg-info/PKG-INFO
+[0.973s] writing dependency_links to practice_pkg.egg-info/dependency_links.txt
+[0.974s] writing entry points to practice_pkg.egg-info/entry_points.txt
+[0.974s] writing requirements to practice_pkg.egg-info/requires.txt
+[0.974s] writing top-level names to practice_pkg.egg-info/top_level.txt
+[0.976s] reading manifest file 'practice_pkg.egg-info/SOURCES.txt'
+[0.976s] writing manifest file 'practice_pkg.egg-info/SOURCES.txt'
+[1.008s] running build_ext
+[1.008s] Creating /home/jadahk/unita_first_step/install/practice_pkg/lib/python3.10/site-packages/practice-pkg.egg-link (link to .)
+[1.009s] Installing move_publisher_node script to /home/jadahk/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.009s] Installing test_node script to /home/jadahk/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.009s] Installing turtle_pose_subscriber_node = practice_pkg.turtle_pose_subscriber:maincontinuous_finder_node script to /home/jadahk/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.009s] 
+[1.009s] Installed /home/jadahk/unita_first_step/build/practice_pkg
+[1.009s] running symlink_data
+[1.042s] Invoked command in '/home/jadahk/unita_first_step/build/practice_pkg' returned '0': PYTHONPATH=/home/jadahk/unita_first_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jadahk/unita_first_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jadahk/unita_first_step/build/practice_pkg/build --no-deps symlink_data

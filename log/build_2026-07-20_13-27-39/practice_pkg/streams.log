@@ -1,0 +1,22 @@
+[0.633s] Invoking command in '/home/jadahk/Desktop/unita_first_step/build/practice_pkg': PYTHONPATH=/home/jadahk/Desktop/unita_first_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jadahk/Desktop/unita_first_step/build/practice_pkg/build --no-deps symlink_data
+[0.887s] running develop
+[1.073s] running egg_info
+[1.073s] writing practice_pkg.egg-info/PKG-INFO
+[1.073s] writing dependency_links to practice_pkg.egg-info/dependency_links.txt
+[1.073s] writing entry points to practice_pkg.egg-info/entry_points.txt
+[1.073s] writing requirements to practice_pkg.egg-info/requires.txt
+[1.073s] writing top-level names to practice_pkg.egg-info/top_level.txt
+[1.075s] reading manifest file 'practice_pkg.egg-info/SOURCES.txt'
+[1.076s] writing manifest file 'practice_pkg.egg-info/SOURCES.txt'
+[1.108s] running build_ext
+[1.108s] Creating /home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/python3.10/site-packages/practice-pkg.egg-link (link to .)
+[1.109s] Installing continuous_finder_node script to /home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.109s] Installing move_publisher_node script to /home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.109s] Installing test_node script to /home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.109s] Installing turtle_pose_subscriber_node script to /home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/practice_pkg
+[1.109s] 
+[1.109s] Installed /home/jadahk/Desktop/unita_first_step/build/practice_pkg
+[1.109s] running symlink_data
+[1.109s] symbolically linking /home/jadahk/Desktop/unita_first_step/build/practice_pkg/resource/practice_pkg -> /home/jadahk/Desktop/unita_first_step/install/practice_pkg/share/ament_index/resource_index/packages
+[1.109s] error: [Errno 17] File exists: '/home/jadahk/Desktop/unita_first_step/build/practice_pkg/resource/practice_pkg' -> '/home/jadahk/Desktop/unita_first_step/install/practice_pkg/share/ament_index/resource_index/packages/practice_pkg'
+[1.142s] Invoked command in '/home/jadahk/Desktop/unita_first_step/build/practice_pkg' returned '1': PYTHONPATH=/home/jadahk/Desktop/unita_first_step/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jadahk/Desktop/unita_first_step/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jadahk/Desktop/unita_first_step/build/practice_pkg/build --no-deps symlink_data

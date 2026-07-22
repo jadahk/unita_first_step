@@ -1,0 +1,37 @@
+[1.370s] Invoking command in '/home/jadahk/unita_first_step/src/practice_pkg': PYTHONPATH=/home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/practice_pkg build --build-base /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build install --record /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/install.log --single-version-externally-managed install_data
+[1.885s] running egg_info
+[1.886s] creating build/practice_pkg/practice_pkg.egg-info
+[1.886s] writing build/practice_pkg/practice_pkg.egg-info/PKG-INFO
+[1.886s] writing dependency_links to build/practice_pkg/practice_pkg.egg-info/dependency_links.txt
+[1.886s] writing entry points to build/practice_pkg/practice_pkg.egg-info/entry_points.txt
+[1.887s] writing requirements to build/practice_pkg/practice_pkg.egg-info/requires.txt
+[1.887s] writing top-level names to build/practice_pkg/practice_pkg.egg-info/top_level.txt
+[1.888s] writing manifest file 'build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+[1.891s] reading manifest file 'build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+[1.892s] writing manifest file 'build/practice_pkg/practice_pkg.egg-info/SOURCES.txt'
+[1.892s] running build
+[1.892s] running build_py
+[1.893s] creating /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build
+[1.893s] creating /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build/lib
+[1.893s] creating /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build/lib/practice_pkg
+[1.893s] copying practice_pkg/test.py -> /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build/lib/practice_pkg
+[1.893s] copying practice_pkg/__init__.py -> /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build/lib/practice_pkg
+[1.894s] running install
+[1.894s] running install_lib
+[1.895s] creating /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages/practice_pkg
+[1.896s] copying /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build/lib/practice_pkg/test.py -> /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages/practice_pkg
+[1.896s] copying /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build/lib/practice_pkg/__init__.py -> /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages/practice_pkg
+[1.896s] byte-compiling /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/test.py to test.cpython-310.pyc
+[1.896s] byte-compiling /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages/practice_pkg/__init__.py to __init__.cpython-310.pyc
+[1.897s] running install_data
+[1.897s] creating /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/share/ament_index
+[1.897s] creating /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/share/ament_index/resource_index
+[1.897s] creating /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/share/ament_index/resource_index/packages
+[1.898s] copying resource/practice_pkg -> /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/share/ament_index/resource_index/packages
+[1.898s] copying package.xml -> /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/share/practice_pkg
+[1.898s] running install_egg_info
+[1.901s] Copying build/practice_pkg/practice_pkg.egg-info to /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages/practice_pkg-0.0.0-py3.10.egg-info
+[1.902s] running install_scripts
+[1.934s] Installing test_node script to /home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/practice_pkg
+[1.934s] writing list of installed files to '/home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/install.log'
+[1.980s] Invoked command in '/home/jadahk/unita_first_step/src/practice_pkg' returned '0': PYTHONPATH=/home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jadahk/unita_first_step/src/practice_pkg/install/practice_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/practice_pkg build --build-base /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/build install --record /home/jadahk/unita_first_step/src/practice_pkg/build/practice_pkg/install.log --single-version-externally-managed install_data

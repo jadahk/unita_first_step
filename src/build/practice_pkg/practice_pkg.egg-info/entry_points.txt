@@ -1,0 +1,6 @@
+[console_scripts]
+continuous_finder_node = practice_pkg.continuous_finder:main
+move_publisher_node = practice_pkg.move_publisher:main
+test_node = practice_pkg.test:main
+turtle_pose_subscriber_node = practice_pkg.turtle_pose_subscriber:main
+

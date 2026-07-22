@@ -1,0 +1,25 @@
+running develop
+running egg_info
+creating practice_pkg.egg-info
+writing practice_pkg.egg-info/PKG-INFO
+writing dependency_links to practice_pkg.egg-info/dependency_links.txt
+writing entry points to practice_pkg.egg-info/entry_points.txt
+writing requirements to practice_pkg.egg-info/requires.txt
+writing top-level names to practice_pkg.egg-info/top_level.txt
+writing manifest file 'practice_pkg.egg-info/SOURCES.txt'
+reading manifest file 'practice_pkg.egg-info/SOURCES.txt'
+writing manifest file 'practice_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/lib/python3.10/site-packages/practice-pkg.egg-link (link to .)
+Installing continuous_finder_node script to /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/lib/practice_pkg
+Installing move_publisher_node script to /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/lib/practice_pkg
+Installing test_node script to /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/lib/practice_pkg
+Installing turtle_pose_subscriber_node script to /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/lib/practice_pkg
+
+Installed /home/jadahk/Desktop/unita_first_step/src/build/practice_pkg
+running symlink_data
+creating /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/share/ament_index
+creating /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/share/ament_index/resource_index
+creating /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/jadahk/Desktop/unita_first_step/src/build/practice_pkg/resource/practice_pkg -> /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/share/ament_index/resource_index/packages
+symbolically linking /home/jadahk/Desktop/unita_first_step/src/build/practice_pkg/package.xml -> /home/jadahk/Desktop/unita_first_step/src/install/practice_pkg/share/practice_pkg
